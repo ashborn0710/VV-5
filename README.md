@@ -18,6 +18,7 @@ The platform allows users to explore available properties, search and filter lis
 - Admin approval and listing verification.
 - AI-powered chatbot for property-related queries.
 - Responsive and user-friendly interface.
+- Rapture update
 
 ### Project Objective
 To build a centralized and transparent real estate platform that makes property discovery and management easier, more accessible, and more reliable by enabling direct communication between property owners and prospective customers.
